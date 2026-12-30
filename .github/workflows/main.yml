@@ -55,7 +55,7 @@ jobs:
         run: |
           vim-themis/bin/themis
           pytest --cov
-      - uses: codecov/codecov-action@v4
+      - uses: codecov/codecov-action@v7
   build:
     needs: test
     runs-on: ubuntu-latest
